@@ -49,7 +49,7 @@ form.addEventListener("submit", function(e) {
     const mood = inputMood.value;
     const content = inputContent.value.trim();
 
-    // Ẩn lỗi trước khi kiểm tra
+   
     errTitle.style.display = "none";
     errCategory.style.display = "none";
     errMood.style.display = "none";
@@ -64,7 +64,7 @@ form.addEventListener("submit", function(e) {
 
     if (!isValid) return;
 
-    // Nếu đang sửa bài viết
+   
     if (editingArticle) {
         editingArticle.title = title;
         editingArticle.entries = category;

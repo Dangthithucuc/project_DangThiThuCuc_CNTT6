@@ -1,4 +1,3 @@
-
 let articles = [
     
     { id: 1, title: "Học JavaScript cơ bản", entries: "Nhật ký học tập", content: "Hôm nay mình học về biến, hàm và vòng lặp. Mọi thứ khá thú vị...", mood: "Hứng thú", status: "Công khai", image: "", date: "2025-04-05" },
@@ -20,7 +19,7 @@ function getTagClass(category) {
     return "tag-blue";
 }
 
-// Render recent posts (3 bài mới)
+
 function renderRecentPosts() {
     const sorted = articles.slice().sort((a,b) => new Date(b.date) - new Date(a.date));
     const recent3 = sorted.slice(0,3);
@@ -30,7 +29,7 @@ function renderRecentPosts() {
 
     if(!mainPost || !sidePosts) return;
 
-    // Bài mới nhất
+   
     mainPost.setAttribute("data-id", recent3[0].id);
     mainPost.querySelector("img").src = COMMON_IMAGE;
     mainPost.querySelector(".post-date").textContent = "Date: " + recent3[0].date;
@@ -44,7 +43,7 @@ function renderRecentPosts() {
         window.location.href = "../bài vt/articledetails.html";
     });
 
-    // 2 bài tiếp theo
+    
     sidePosts.innerHTML = recent3.slice(1).map(post => `
         <div class="side-post-item" data-id="${post.id}">
             <img src="${COMMON_IMAGE}" alt="Post Image">
@@ -65,7 +64,7 @@ function renderRecentPosts() {
     });
 }
 
-// Render older posts (phần blog-grid)
+
 function renderBlogGrid() {
     const blogContainer = document.querySelector(".blog-grid");
     if(!blogContainer) return;
@@ -91,7 +90,7 @@ function renderBlogGrid() {
     });
 }
 
-// Sign In / Sign Up modal
+
 function setupAuthModal() {
     const signUpBtn = document.getElementById("signUpBtn");
     const signInBtn = document.getElementById("signInBtn");

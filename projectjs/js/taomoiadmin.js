@@ -11,22 +11,16 @@ const errContent = document.getElementById("error-content");
 
 const successMessage = document.getElementById("success-message");
 
-// =========================
-// Lấy dữ liệu
-// =========================
+
 let articles = JSON.parse(localStorage.getItem("articles")) || [];
 let categories = [];
 
-// =========================
-// Load lại categories mới nhất
-// =========================
+
 function loadCategories() {
     categories = JSON.parse(localStorage.getItem("entries")) || [];
 }
 
-// =========================
-// Render dropdown category
-// =========================
+
 function renderCategoryDropdown() {
     loadCategories();
 
@@ -40,26 +34,22 @@ function renderCategoryDropdown() {
     });
 }
 
-// =========================
-// TỰ ĐỘNG CẬP NHẬT
-// =========================
 
-// Khi load trang
+
+
 renderCategoryDropdown();
 
-// Khi quay lại tab (rất quan trọng)
+
 window.addEventListener("focus", renderCategoryDropdown);
 
-// Khi localStorage thay đổi từ tab khác
+
 window.addEventListener("storage", renderCategoryDropdown);
 
-// Khi trang chủ đề tự dispatch event
+
 window.addEventListener("categoriesUpdated", renderCategoryDropdown);
 
 
-// =========================
-// Validate
-// =========================
+
 function checkEmpty(value, errorElement, fieldName) {
     if (!value) {
         errorElement.textContent = `${fieldName} không được để trống`;
@@ -70,13 +60,11 @@ function checkEmpty(value, errorElement, fieldName) {
     return true;
 }
 
-// =========================
-// Submit form
-// =========================
+
 form.addEventListener("submit", function(e) {
     e.preventDefault();
 
-    // reset lỗi
+    
     errTitle.style.display = "none";
     errCategory.style.display = "none";
     errMood.style.display = "none";

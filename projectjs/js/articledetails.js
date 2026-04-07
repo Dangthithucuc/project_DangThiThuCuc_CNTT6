@@ -1,8 +1,3 @@
-
-
-
-// articledetails.js
-
 let articles = [
     { id: 1, title: "Học JavaScript cơ bản", entries: "Nhật ký học tập", content: "Hôm nay mình học về biến, hàm và vòng lặp. Mọi thứ khá thú vị...", mood: "Hứng thú", status: "Công khai", image: "", date: "2025-04-05" },
     { id: 2, title: "Chạy bộ buổi sáng", entries: "Nhật ký trải nghiệm", content: "Buổi sáng đi chạy, không khí thật trong lành và dễ chịu...", mood: "Thư giãn", status: "Công khai", image: "", date: "2025-04-04" },
@@ -28,14 +23,14 @@ function renderArticleDetails() {
     const article = articles.find(a => a.id == articleId);
     if (!article) return;
 
-    // Lấy khung container chính
-    const mainCard = document.querySelector(".main-card .content-wrapper");
+  
+    const mainCard = document.querySelector(".main-card .post-container");
     if (!mainCard) return;
 
-    // Xóa toàn bộ HTML cũ trong khung
+   
     mainCard.innerHTML = "";
 
-    // Render toàn bộ nội dung bài viết
+    
     const postHTML = `
     <div class="post-container">
         <div class="post-content">
@@ -49,7 +44,7 @@ function renderArticleDetails() {
     mainCard.innerHTML = postHTML;
 }
 
-// Khi load trang
+
 document.addEventListener("DOMContentLoaded", () => {
     renderArticleDetails();
 });
