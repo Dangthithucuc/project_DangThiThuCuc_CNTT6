@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add New Article</title>
+    <link rel="stylesheet" href="../css/taomoi.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <img src="../bài vt/ảnh/Chip.png" alt="Icon">
+        <span>RIKKEI_EDU_BLOG</span>
+    </div>
+
+    <div class="search-container">
+        <input type="text" placeholder="Search for articles">
+        <img src="../bài vt/ảnh/search.png" alt="" style="width: 20px; height: 20px; position: relative; top: 5px;left: 5px;">
+    </div>
+
+    <div class="profile-dropdown">
+        <img src="../bài vt/ảnh/Avatar.png" alt="Avatar" class="avatar-img">
+        
+        <div class="dropdown-content">
+            <div class="user-info">
+                <img src="../bài vt/ảnh/Avatar.png" alt="Avatar small">
+                <div>
+                    <strong>Rikkei</strong><br>
+                    <span>rikkei@gmail.com</span>
+                </div>
+            </div>
+            <hr>
+            <a href="#">View profile</a>
+            <a href="#">Update profile picture</a>
+            <a href="#">Change password</a>
+            <hr>
+            <a href="#" class="logout">Log out</a>
+        </div>
+    </div>
+</header>
+
+<main>
+<div class="container">
+    <div class="form-header">
+        <h2>📝 Add New Article</h2>
+        <span class="close-btn">&times;</span>
+    </div>
+
+    
+    <form id="addForm">
+
+        <div class="form-group">
+            <label>Title:</label>
+            <input type="text" id="title">
+            <div class="error" id="error-title"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Article Categories:</label>
+            <select id="category">
+                <option value=""></option>
+                <option value="1">Nhật ký học tập </option>
+                <option value="2">Nhật ký mục tiêu và kế hoạch</option>
+                <option value="3">Nhật ký trải nghiệm- học qua đời sống</option>
+            </select>
+            <div class="error" id="error-category"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Mood:</label>
+            <select id="mood">
+                <option value="">--Chọn--</option>
+                <option value="Vui">😃 Happy</option>
+                <option value="Buồn">😢 Sad</option>
+                <option value="Bình thường">😐 Neutral</option>
+            </select>
+            <div class="error" id="error-mood"></div>
+        </div>
+
+        <div class="form-group">
+            <label>Content:</label>
+            <textarea id="content" rows="5"></textarea>
+            <div class="error" id="error-content"></div>
+        </div>
+
+        <div class="form-group row">
+            <label>Status</label>
+            <div class="radio-group">
+                <input type="radio" name="status" value="Công khai" checked>
+                <label>Công khai</label>
+
+                <input type="radio" name="status" value="Riêng tư">
+                <label>Riêng tư</label>
+            </div>
+        </div>
+
+       
+        <div id="success-message" class="error"></div>
+
+        <div class="upload-box">
+            <div class="upload-icon">☁️</div>
+            <p>Browse and chose the files you want to upload from your computer</p>
+        </div>
+
+        <button type="submit" class="add-btn">Add</button>
+    </form>
+
+</div>
+</main>
+
+<!-- ✅ JS -->
+<script src="../js/taomoi.js"></script>
+
+</body>
+</html>

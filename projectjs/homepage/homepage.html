@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Blog UI</title>
+    <link rel="stylesheet" href="../css/homepage.css">
+</head>
+
+<body>
+
+
+<header class="header">
+    <div class="logo">
+        <img src="../homepage/ảnh/Chip.png" alt="">
+        RIKKEI_EDU_BLOG
+    </div>
+
+    <div class="search-container">
+        <input type="text" placeholder="Search for articles" class="search-input">
+        <span>
+            <img src="../homepage/ảnh/search.png" alt=""
+                style="width: 20px; height: 20px; position: relative; left: 850px; bottom: 25px;">
+        </span>
+    </div>
+
+    <!-- AUTH BUTTON -->
+    <div class="auth-buttons">
+        <button onclick="goToRegister()" id="signUpBtn">Sign Up</button>
+        <button onclick="goToLogin()"  id="signInBtn">Sign In</button>
+    </div>
+</header>
+
+
+<div class="container">
+
+    <h2 class="section-title">Recent blog posts</h2>
+
+    <div class="recent-grid">
+        <article class="main-post">
+            <img src="../homepage/ảnh/Image.png">
+            <p class="post-date">Date: 2025-02-25</p>
+            <h3>A Productive Day at Work</h3>
+            <p class="post-desc">
+                Today was a really productive day at work. I managed to finish a report ahead of schedule.
+            </p>
+            <span class="tag tag-purple">Daily Journal</span>
+        </article>
+
+        <div class="side-posts">
+            <div class="side-post-item">
+                <img src="../homepage/ảnh/Image (1).png">
+                <div>
+                    <p class="post-date">Date: 2025-02-24</p>
+                    <h4>My First Job Interview Experience</h4>
+                    <p>I had my first job interview today! I was nervous at first...</p>
+                    <span class="tag tag-blue">Work & Career</span>
+                </div>
+            </div>
+
+            <div class="side-post-item">
+                <img src="../homepage/ảnh/Image (2).png">
+                <div>
+                    <p class="post-date">Date: 2025-02-23</p>
+                    <h4>Overthinking Everything</h4>
+                    <p>Lately, I have been overthinking everything...</p>
+                    <span class="tag tag-green">Personal Thoughts</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <div class="blog-nav">
+        <div class="nav-tabs">
+            <a href="#" class="tab-active">All blog posts</a>
+            <a href="myposts.html" class="tab-inactive">All my posts</a>
+        </div>
+
+        <div class="category-filters">
+            <span class="filter-item">Daily Journal</span>
+            <span class="filter-item">Work & Career</span>
+            <span class="filter-item">Personal Thoughts</span>
+            <span class="filter-item">Emotions & Feelings</span>
+        </div>
+    </div>
+
+    <!-- POSTS -->
+    <div class="blog-grid">
+        <div class="post-card">
+            <img src="../homepage/ảnh/Image.png">
+            <p class="post-date">Date: 2025-02-18</p>
+            <h3>How collaboration makes us better designers</h3>
+            <p class="post-desc">Collaboration makes teams stronger.</p>
+            <span class="tag tag-blue">Work & Career</span>
+        </div>
+
+        <div class="post-card">
+            <img src="../homepage/ảnh/Image (1).png">
+            <p class="post-date">Date: 2025-02-15</p>
+            <h3>Top 10 Javascript frameworks</h3>
+            <p class="post-desc">JS frameworks make development easier.</p>
+            <span class="tag tag-blue">Work & Career</span>
+        </div>
+
+        <div class="post-card">
+            <img src="../homepage/ảnh/Image (2).png">
+            <p class="post-date">Date: 2025-02-05</p>
+            <h3>Podcast: Creating a better community</h3>
+            <p class="post-desc">Building a community is not complicated.</p>
+            <span class="tag tag-purple">Emotions & Feelings</span>
+        </div>
+    </div>
+    
+           <div class="pagination">
+    <span>← Previous</span>
+    <span class="page-active">1</span>
+    <span>2</span>
+    <span>3</span>
+    <span>Next →</span>
+</div>
+</div>
+
+<img src="" alt="">
+<footer>
+    
+        <div >
+            <div class="footer-grid">
+            <div class="footer-col">
+                <div class="footer-logo" >MY BLOG</div>
+              
+            </div>
+              <div class="footer-col" style="width: 20%;">
+                <h4>About Rareblocks</h4>
+                <p style=" color:#52525b;">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam dictum aliquet accumsan porta lectus ridiculus in mattis. Netus sodales in volutpat ullamcorper amet adipiscing fermentum.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Company</h4>
+                <ul>
+                    <li>About</li>
+                    <li>Features</li>
+                    <li>Works</li>
+                    <li>Career</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Help</h4>
+                <ul>
+                    <li>Customer Support</li>
+                    <li>Delivery Details</li>
+                    <li>Terms & Conditions</li>
+                    <li>Privacy Policy</li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Resources</h4>
+                <ul>
+                    <li>Free eBooks</li>
+                    <li>Development Tutorial</li>
+                    <li>How to - Blog</li>
+                    <li>Youtube Playlist</li>
+                </ul>
+            </div>
+        </div>
+        </div>
+       <div class="footer-bottom">
+          <img src="../homepage/ảnh/1.png" alt="">
+          <img src="../homepage/ảnh/2.png" alt="">
+          <img src="../homepage/ảnh/logo-instagram 1.png" alt="">
+          <img src="../homepage/ảnh/logo-github 1.png" alt="">
+        </div>
+    
+    
+</footer>
+<!-- Modal xác nhận đi tới Sign In / Sign Up -->
+<div id="authModal" class="modal" style="display:none;">
+  <div class="modal-content">
+    <p id="authModalText">Bạn có chắc muốn tiếp tục?</p>
+    <div class="modal-buttons">
+      <button id="confirmAuth">Đồng ý</button>
+      <button id="cancelAuth">Hủy</button>
+    </div>
+  </div>
+</div>
+<!-- JS -->
+<script src="../js/homepage.js"></script>
+
+</body>
+</html>

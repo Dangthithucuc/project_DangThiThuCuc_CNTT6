@@ -1,0 +1,168 @@
+  /* GIỮ NGUYÊN CSS TRANG CHỦ CỦA BẠN */
+        * { 
+            margin: 0;
+             padding: 0;
+              box-sizing: border-box;
+               font-family: Arial, sans-serif; 
+            }
+        main {
+             display: flex; 
+             background-color:
+              #f9fafb; 
+              min-height: 100vh;
+             }
+        .sidebar {
+             width: 240px;
+              background: white; 
+              border-right: 1px solid #ddd;
+               padding: 20px; }
+        .nav { 
+            display: flex;
+             flex-direction: column;
+              gap: 10px; }
+        .nav-a {
+             background-color: #d7edff; 
+             text-decoration: none;
+              color: #3088f7; 
+              padding: 10px; 
+              border-radius: 5px; 
+              font-weight: bolder; 
+              display: flex;
+               align-items: center;
+                gap: 15px; }
+        .active {
+             background-color: #eef2ff;
+              color: #4f46e5; 
+              font-weight: bold;
+             }
+        .content {
+             flex: 1; 
+             padding: 30px;
+             }
+        .top {
+             display: flex;
+              gap: 200px; 
+              margin-bottom: 20px; 
+              align-items: center;
+             }
+        .box-table {
+             background: white;
+              border: 1px solid #ddd; 
+              border-radius: 8px; }
+        table { 
+            width: 100%;
+             border-collapse: collapse;
+             }
+        th {
+             background: #f8f8f8;
+              padding: 12px;
+               text-align: left;
+                border-bottom: 1px solid #ddd; 
+                font-size: 13px;
+                 color: #666; }
+        td { 
+            padding: 12px;
+             border-bottom: 1px solid #eee;
+              font-size: 14px;
+             }
+        .avatar-img { 
+            width: 35px; 
+            height: 35px;
+             border-radius: 50%; 
+             background-color: #eee; 
+             object-fit: cover; 
+            }
+        header { 
+            display: flex; 
+            justify-content: end;
+             padding: 10px; }
+        hr { 
+            border: 1px solid black;
+         }
+        .actions a {
+             text-decoration: none; 
+             font-weight: bold; 
+             padding: 6px 16px; 
+             border-radius: 20px; 
+             display: inline-block;
+              margin-right: 8px; 
+              font-size: 14px;
+             }
+        .actions a:first-child { 
+            background-color: #44ef55; 
+            color: white; }
+        .actions a:last-child { 
+            background-color:#ef4444;
+             color: white; 
+            }
+        
+     
+        .btn-add-new { 
+          background-color: #6c4ab6;
+           color: white; 
+           text-decoration: none;
+            padding: 10px 20px;
+             border-radius: 20px; 
+             font-size: 14px;
+              display: inline-block;
+               margin-bottom: 20px; 
+               font-weight: bold;
+           }
+        .status-tag {
+          padding: 4px 10px; 
+          border-radius: 12px;
+           font-size: 12px; 
+           font-weight: bold;
+           }
+        .public {
+           background: #d1fae5;
+            color: #065f46; 
+          }
+          .private {
+               background: #fee2e2;
+            color:#991b1b; 
+          }
+         
+          .pg {
+               position: relative;
+               top: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  font-family: sans-serif;
+  padding: 0 50px;
+  
+}
+
+
+.pg button {
+  border: none;
+  background: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #666;
+}
+
+
+.pg .at {
+  background: #f9f5ff;
+  color: #7f56d9;
+  font-weight: bold;
+}
+
+
+.pg button:hover { background: #f5f5f5;
+ }
+ .pg .buttonbig {
+    color: black;
+    border: 1px solid gray;
+ }
+ td {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+ 

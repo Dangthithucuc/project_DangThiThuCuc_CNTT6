@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý bài viết</title>
+    <link rel="stylesheet" href="../css/article.css">
+
+</head>
+<body>
+    <header>
+        <img src="../phần admin/ảnh/mail.png" alt=""> <img src="../phần admin/ảnh/bell.png" alt=""> <img src="../phần admin/ảnh/Ellipse 6.png" alt="" class="avatar-img">
+    </header>
+    <hr>
+    <main>
+       <div class="sidebar">
+      
+        <div class="nav">
+            <a href="user.html" class="nav-a "><img src="../phần admin/ảnh/Users_Group.png" alt="">    Manage Users</a>
+            <a href="entries.html" class="nav-a"><img src="../phần admin/ảnh/Book.svg" alt="">    Manage Entries</a>
+            <a href="article.html" class="nav-a"><img src="../phần admin/ảnh/Book_Open.svg" alt="">    Manage Article</a>
+            <a href="../phần đăng nhập/login.html" class="nav-a "> <img src="../phần admin/ảnh/Log_Out.svg" alt="">     Log out</a>
+        </div>
+    </div>
+
+        <div class="content">
+            <div class="top">
+                <h2>Quản lý bài viết</h2>
+            </div>
+            <a href="../bài vt/taomoiadmin.html" class="btn-add-new">Thêm mới bài viết</a>
+            <div class="box-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ảnh</th>
+                            <th>Tiêu đề</th>
+                            <th>Chủ đề</th>
+                            <th>Nội dung</th>
+                            <th>Trạng thái</th>
+                            <th>Chỉnh sửa trạng thái</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><img src="../phần admin/ảnh/Bài viết 1.png" width="60" style="border-radius:4px"></td>
+                            <td><strong>Học nấu cá sốt cà chua</strong></td>
+                            <td>Nấu ăn</td>
+                            <td>tôi đã học được cách nấu ăn...</td>
+                            <td><span class="status-tag public">Public</span></td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">Public</option>
+                                    <option value="">Private</option>
+                                </select>
+                            </td>
+                            <td class="actions"><a href="#">Sửa</a><a href="#">Xóa</a></td>
+                        </tr>
+                         <tr>
+                            <td><img src="../phần admin/ảnh/Bài viết 2.png" width="60" style="border-radius:4px"></td>
+                            <td><strong>Bí kíp viết CV ngành IT</strong></td>
+                            <td>IT</td>
+                            <td>Chia sẻ cách viết CV ấn tượng...</td>
+                            <td><span class="status-tag private">Private</span></td>
+                            <td>
+                                <select name="" id="">
+                                    <option value="">Private</option>
+                                    <option value="">Public</option>
+                                    
+                                </select>
+                            </td>
+                            <td class="actions"><a href="#">Sửa</a><a href="#">Xóa</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+             <div class="pg">
+  <button class="buttonbig"> <img src="../phần admin/ảnh/Icon.png" alt="">Previous</button>
+
+  <div>
+  <button class="at">1</button>
+  <button>2</button>
+  <button>3</button>
+  <span>...</span>
+  <button>10</button>
+  </div>
+ <img src="" alt="">
+  <button class="buttonbig">Next <img src="../phần admin/ảnh/Icon (1).png" alt=""></button>
+        </div>
+        <img src="" alt="">
+    </main>
+   <script src="../js/article.js"></script>
+</body>
+</html>

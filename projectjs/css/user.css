@@ -1,0 +1,224 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        main {
+            display: flex;
+            background-color: #f9fafb;
+            min-height: 100vh;
+        }
+
+      
+        .sidebar {
+            width: 240px;
+            background: white;
+            border-right: 1px solid #ddd;
+            padding: 20px;
+        }
+
+        .sidebar h2 {
+            color: #4f46e5;
+            margin-bottom: 25px;
+        }
+
+        .nav {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .nav-a {
+            background-color: #d7edff;
+            text-decoration: none;
+            color: #3088f7;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bolder;
+            display: flex;       
+            align-items: center; 
+            gap: 15px;          
+            text-decoration: none; 
+           
+            
+        }
+
+        .active {
+            background-color: #eef2ff;
+            color: #4f46e5;
+            font-weight: bold;
+        }
+
+        
+        .content {
+            flex: 1;
+            padding: 30px;
+        }
+
+        .top {
+            display: flex;
+            gap: 200px;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+
+        .search-input {
+            padding: 20px;
+            width: 680px;
+            border: none;
+            border-radius: 5px;
+            color: black;
+        }
+
+      
+        .box-table {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th {
+            background: #f8f8f8;
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+            font-size: 13px;
+            color: #666;
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            font-size: 14px;
+        }
+
+        .user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+       
+        .avatar-img {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            background-color: #eee; 
+            object-fit: cover;
+        }
+
+        .actions a {
+            color: blue;
+            text-decoration: none;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        .logout {
+            margin-top: 30px;
+            color: red !important;
+        }
+        #head {
+            display: flex;
+           align-items: center;
+           justify-content: space-around;
+        }
+        header {
+          display: flex;
+          justify-content: end;
+        }
+        hr {
+            border: 1px solid black;
+        }
+      
+.actions a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 8px;
+    font-size: 14px;
+}
+
+
+.actions a:first-child {
+    background-color: #f5f0ff; 
+    color: #6c4ab6;
+}
+
+
+.actions a:last-child {
+    background-color: #eef7ff;
+    color: #1a73e8;
+}
+
+
+.actions a:hover {
+    opacity: 0.8;
+}
+#icon {
+    position: relative;
+    left: 29px;
+    top: 4px;
+}
+#users {
+     text-decoration: none;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-block;
+    margin-right: 8px;
+    font-size: 14px;
+   background-color: #f5f0ff; 
+    color: #6c4ab6;
+}
+
+
+.pg {
+   margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  font-family: sans-serif;
+ 
+  
+}
+
+
+.pg button {
+  border: none;
+  background: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #666;
+}
+
+
+.pg .at {
+  background: #f9f5ff;
+  color: #7f56d9;
+  font-weight: bold;
+}
+
+
+.pg button:hover { background: #f5f5f5;
+ }
+ .pg .buttonbig {
+    color: black;
+    border: 1px solid gray;
+ }
+ th img {
+    position: relative;
+    top: 6px;
+ }
+ 

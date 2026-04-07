@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Rikkei Education</title>
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="register (2).png" alt="" id="img">
+
+    <section>
+        <div id="title">
+            <h1>Welcome to the website</h1>
+            <p id="rikkei">RIKKEI EDUCATION</p>
+        </div>
+<img src="../phần admin/ảnh/" alt="">
+        <div class="form-right">
+            <form id="registerForm">
+                <div class="row">
+                    <div class="input-group">
+                        <label for="name1">First name</label>
+                        <input type="text" id="name1">
+                        <p class="error" id="error-name1"></p>
+                    </div>
+                    <div class="input-group">
+                        <label for="name2">Last name</label>
+                        <input type="text" id="name2">
+                        <p class="error" id="error-name2"></p>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email">
+                    <p class="error" id="error-email"></p>
+                    
+                </div>
+
+                <div class="input-group">
+                    <label for="pass">Password</label>
+                    <input type="password" id="pass">
+                    <p class="error" id="error-pass"></p>
+                </div>
+
+                <div class="input-group">
+                    <label for="confirpass">Confirm Password</label>
+                    <input type="password" id="confirpass">
+                    <p class="error" id="error-confirpass"></p>
+                </div>
+
+                <button type="submit" style="width: 70px;">Sign up</button>
+                <p id="success-message" class="success"></p>
+                 <p class="login-text-white">Already have an account?   <a href="../phần đăng nhập/login.html">login</a></p>
+            </form>
+
+           
+        </div>
+    </section>
+</div>
+<script src="../js/register.js"></script>
+</body>
+</html>

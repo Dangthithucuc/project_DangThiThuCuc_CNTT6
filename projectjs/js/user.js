@@ -1,0 +1,143 @@
+
+
+let users = JSON.parse(localStorage.getItem("users"));
+
+if (!users) {
+    users = [
+        { id: 1, firstname: "Lê", lastname: "Minh Thu", email: "minhthu@gmail.com", password: "123456" },
+        { id: 2, firstname: "Vũ", lastname: "Hồng Vân", email: "hongvan@yahoo.com", password: "abc123" },
+        { id: 3, firstname: "Đặng", lastname: "Thu Cúc", email: "dangthucuc.2007@gmail.com", password: "thucuc123" }
+    ];
+    localStorage.setItem("users", JSON.stringify(users));
+}
+
+
+let currentUsers = [...users];
+let currentPage = 1;
+const itemsPerPage = 5;
+let sortAsc = true;
+
+
+const tbody = document.querySelector("tbody");
+const searchInput = document.getElementById("search-input");
+const usersCount = document.getElementById("users");
+const sortBtn = document.querySelector("th img");
+const paginationDiv = document.querySelector(".pg div");
+
+
+function renderUsers(list) {
+    tbody.innerHTML = "";
+
+    const start = (currentPage - 1) * itemsPerPage;
+    const pagedUsers = list.slice(start, start + itemsPerPage);
+
+    pagedUsers.forEach(user => {
+        const tr = document.createElement("tr");
+
+        tr.innerHTML = `
+        <td>
+            <div class="user">
+                <img src="../phần admin/ảnh/Avatar.png" class="avatar-img">
+                <div>
+                    <strong>${user.firstname} ${user.lastname}</strong><br>
+                    <small>@${user.firstname.toLowerCase()}</small>
+                </div>
+            </div>
+        </td>
+        <td>hoạt động</td>
+        <td>${user.email}</td>
+        <td class="actions">
+            <a href="#" onclick="blockUser(${user.id})">block</a>
+            <a href="#" onclick="unblockUser(${user.id})">unblock</a>
+        </td>
+        `;
+
+        tbody.appendChild(tr);
+    });
+
+    usersCount.textContent = `${list.length} users`;
+
+    renderPagination(list.length);
+}
+
+
+if (searchInput) {
+    searchInput.addEventListener("input", () => {
+        const keyword = searchInput.value.toLowerCase();
+
+        currentUsers = users.filter(u =>
+            (u.firstname + " " + u.lastname).toLowerCase().includes(keyword) ||
+            u.email.toLowerCase().includes(keyword)
+        );
+
+        currentPage = 1;
+        renderUsers(currentUsers);
+    });
+}
+
+
+if (sortBtn) {
+    sortBtn.addEventListener("click", () => {
+        currentUsers.sort((a, b) => {
+            let nameA = (a.firstname + " " + a.lastname).toLowerCase();
+            let nameB = (b.firstname + " " + b.lastname).toLowerCase();
+
+            return sortAsc
+                ? nameA.localeCompare(nameB)
+                : nameB.localeCompare(nameA);
+        });
+
+        sortAsc = !sortAsc;
+        renderUsers(currentUsers);
+    });
+}
+
+
+function renderPagination(totalItems) {
+    paginationDiv.innerHTML = "";
+
+    const totalPages = Math.ceil(totalItems / itemsPerPage);
+
+    for (let i = 1; i <= totalPages; i++) {
+        const btn = document.createElement("button");
+        btn.textContent = i;
+
+        if (i === currentPage) btn.classList.add("at");
+
+        btn.addEventListener("click", () => {
+            currentPage = i;
+            renderUsers(currentUsers);
+        });
+
+        paginationDiv.appendChild(btn);
+    }
+}
+
+
+document.querySelectorAll(".buttonbig").forEach(btn => {
+    btn.addEventListener("click", () => {
+        const totalPages = Math.ceil(currentUsers.length / itemsPerPage);
+
+        if (btn.textContent.includes("Previous") && currentPage > 1) {
+            currentPage--;
+        }
+
+        if (btn.textContent.includes("Next") && currentPage < totalPages) {
+            currentPage++;
+        }
+
+        renderUsers(currentUsers);
+    });
+});
+
+
+function blockUser(id) {
+    alert("Block user id = " + id);
+}
+
+function unblockUser(id) {
+    alert("Unblock user id = " + id);
+}
+
+
+renderUsers(currentUsers);

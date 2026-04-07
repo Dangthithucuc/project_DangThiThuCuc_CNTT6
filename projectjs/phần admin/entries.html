@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Entries</title>
+    <link rel="stylesheet" href="../css/entries.css">
+</head>
+<body>
+    <header>
+        <img src="../phần admin/ảnh/mail.png" alt=""> 
+        <img src="../phần admin/ảnh/bell.png" alt=""> 
+        <img src="../phần admin/ảnh/Avatar.png" alt="" class="avatar-img">
+    </header>
+    <hr>
+    <main>
+       <div class="sidebar">
+      
+        <div class="nav">
+            <a href="user.html" class="nav-a "><img src="../phần admin/ảnh/Users_Group.png" alt="">    Manage Users</a>
+            <a href="entries.html" class="nav-a"><img src="../phần admin/ảnh/Book.svg" alt="">    Manage Entries</a>
+            <a href="article.html" class="nav-a"><img src="../phần admin/ảnh/Book_Open.svg" alt="">    Manage Article</a>
+            <a href="../phần đăng nhập/login.html" class="nav-a "> <img src="../phần admin/ảnh/Log_Out.svg" alt="">     Log out</a>
+        </div>
+    </div>
+
+        <div class="content">
+            <div class="entries-box">
+                <div class="title">
+                    <img src="../phần admin/ảnh/Book.svg" alt="icon" style="width: 30px;"> Manage Categories
+                </div>
+
+                <div class="form-group">
+                    <label for="cat-name">Category Name:</label>
+                    <input type="text" id="cat-name" placeholder="Enter category name">
+                   
+                    <p id="error-msg" style="color:red; font-size:14px;"></p>
+                </div>
+                
+                <button class="btn-add">Add Category</button>
+
+                <div class="list-title">
+                    <img src="../phần admin/ảnh/Book.svg" alt="icon" style="width: 20px;"> Category List
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 10%;">#</th>
+                            <th style="width: 60%;">Category Name</th>
+                            <th style="width: 30%;">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                            <td>1</td>
+                            <td>Ví dụ Category 1</td>
+                            <td>
+                                <button class="btn-action btn-edit">Edit</button>
+                                <button class="btn-action btn-delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Ví dụ Category 2</td>
+                            <td>
+                                <button class="btn-action btn-edit">Edit</button>
+                                <button class="btn-action btn-delete">Delete</button>
+                            </td>
+                        </tr>
+                        
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+    <script src="../js/entries.js"></script>
+</body>
+</html>

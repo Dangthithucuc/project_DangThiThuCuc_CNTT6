@@ -1,0 +1,106 @@
+ body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            
+             
+        }
+        main {
+            display: flex;
+            gap: 500px;
+        }
+
+       
+        .container {
+            display: flex; 
+            align-items: center;
+            justify-content: center;
+            height: 90vh;
+            width: 100%;
+        }
+
+        .anh-trai {
+            width: 45%;
+            text-align: center;
+            height: 70%;
+        }
+
+        .anh-trai img {
+            width: 80%;
+        }
+
+        .form-phai {
+            width: 35%;
+            padding: 90px;
+            height: 70%;
+           
+        }
+
+       
+        input {
+            width: 70%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 15px;
+            font-size: 13px;
+            color:black;
+        }
+
+      
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer màu xanh ở dưới cùng */
+        footer {
+            background-color: #0d6efd;
+            color: white;
+            padding:  0 0 0 50px;
+            position: relative;
+            bottom: 90px;
+            bottom: 70px;
+            
+            display: flex;
+            justify-content:space-between;
+           align-items: center;
+        }
+        footer img {
+            width: 50px;
+            height: 50px;
+        }
+        a {
+            color: red;
+            
+            font-weight: bold;
+        }
+        .form-phai img {
+            width: 40px;
+            height: 40px;
+            position: relative;
+            top: 8px;
+        }
+        .kcinput {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .logo {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+       #logo {
+        position: relative;
+        bottom: 10px;
+       }
